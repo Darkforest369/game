@@ -1,6 +1,6 @@
 const games = [
   {
-    title: "Family Feud (Christmas Feud)",
+    title: "Family Feud",
     description:
       "A real-time, multiplayer party game where teams guess the most popular answers. Features a live projector presentation mode.",
     link: "https://online-family-feud.onrender.com",
